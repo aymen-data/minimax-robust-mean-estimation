@@ -1,0 +1,64 @@
+{
+  "tables": {
+    "median_risk.csv": {
+      "rows": 7,
+      "max_abs_numeric_difference": 0.0
+    },
+    "anisotropy.csv": {
+      "rows": 5,
+      "max_abs_numeric_difference": 0.0
+    },
+    "accuracy_runs.csv": {
+      "rows": 864,
+      "max_abs_numeric_difference": 0.0
+    },
+    "accuracy_summary.csv": {
+      "rows": 36,
+      "max_abs_numeric_difference": 0.0
+    },
+    "marge_resume.csv": {
+      "rows": 8,
+      "max_abs_numeric_difference": 0.0
+    },
+    "marge_tirages.csv": {
+      "rows": 192,
+      "max_abs_numeric_difference": 0.0
+    },
+    "rotation_runs.csv": {
+      "rows": 2793,
+      "max_abs_numeric_difference": 0.0
+    },
+    "rotation_summary.csv": {
+      "rows": 171,
+      "max_abs_numeric_difference": 0.0
+    },
+    "rotation_ranges.csv": {
+      "rows": 9,
+      "max_abs_numeric_difference": 0.0
+    },
+    "disk-experiment-results.txt": {
+      "rows": 3,
+      "max_abs_numeric_difference": 0.0
+    },
+    "validation.json": {
+      "seed": 0.0,
+      "maximum_linear_reduction_identity_error": 1.3190291663491542e-14,
+      "minimum_residual_covariance_eigenvalue": 1.1225361015800081e-14,
+      "minimum_near_breakdown_coupling_probability": 1.1102230246251565e-16,
+      "minimum_tested_quantile_ratio": 0.0,
+      "scalar_replications": 0.0,
+      "anisotropic_replications": 0.0
+    }
+  },
+  "tolerances": {
+    "absolute": 1e-10,
+    "relative": 1e-11
+  },
+  "environment": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "python": "3.12.14"
+  },
+  "platform": "Windows-11-10.0.26200-SP0",
+  "fixed_training_and_test": true
+}

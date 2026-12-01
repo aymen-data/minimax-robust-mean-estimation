@@ -1,0 +1,29 @@
+{
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "ipykernel": "7.4.0",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0"
+  },
+  "equations": 48,
+  "gaussian_losses": 14400,
+  "gaussian_max_abs_difference": 0.0,
+  "original_tables": [
+    "median_risk.csv",
+    "anisotropy.csv",
+    "accuracy_runs.csv",
+    "accuracy_summary.csv",
+    "marge_resume.csv",
+    "marge_tirages.csv",
+    "rotation_runs.csv",
+    "rotation_summary.csv",
+    "rotation_ranges.csv",
+    "disk-experiment-results.txt",
+    "validation.json"
+  ],
+  "test_images": 1797,
+  "draws": 24,
+  "kernel": "ZMQInteractiveShell"
+}

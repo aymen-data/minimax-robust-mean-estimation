@@ -1,0 +1,73 @@
+{
+  "dataset_doi": "10.24432/C50P49",
+  "archive_sha256": "0d7b054fea010270e9b3f06411c654c5e59547732ad626381980baffe0a23fb0",
+  "numpy": "2.3.5",
+  "scipy": "1.18.1",
+  "python": "3.12.14",
+  "seed": 20261127,
+  "repeats": 24,
+  "train_original": 3823,
+  "train_balanced": 3760,
+  "per_class": 376,
+  "test_official": 1797,
+  "test_counts": [
+    178,
+    182,
+    177,
+    183,
+    181,
+    182,
+    181,
+    179,
+    174,
+    180
+  ],
+  "eigenvalues": [
+    179.23163601449497,
+    160.7485844445454,
+    141.47138028377682,
+    100.42326610762086,
+    68.365003483492,
+    61.8397660405786,
+    56.13130175545691,
+    44.73237817909143
+  ],
+  "pca_fraction_variance": 0.6756350186353967,
+  "dimensions": 8
+}
+cyclic 0.0 mean 86.644
+cyclic 0.0 coordinate_median 86.422
+cyclic 0.0 directional_median 86.477
+cyclic 0.05 mean 86.772
+cyclic 0.05 coordinate_median 86.413
+cyclic 0.05 directional_median 86.464
+cyclic 0.1 mean 86.946
+cyclic 0.1 coordinate_median 86.192
+cyclic 0.1 directional_median 86.311
+cyclic 0.2 mean 86.285
+cyclic 0.2 coordinate_median 85.601
+cyclic 0.2 directional_median 85.803
+cyclic 0.3 mean 82.758
+cyclic 0.3 coordinate_median 84.37
+cyclic 0.3 directional_median 84.711
+cyclic 0.4 mean 65.695
+cyclic 0.4 coordinate_median 80.764
+cyclic 0.4 directional_median 80.069
+mixed 0.0 mean 86.644
+mixed 0.0 coordinate_median 86.422
+mixed 0.0 directional_median 86.477
+mixed 0.05 mean 86.503
+mixed 0.05 coordinate_median 86.327
+mixed 0.05 directional_median 86.443
+mixed 0.1 mean 86.452
+mixed 0.1 coordinate_median 86.192
+mixed 0.1 directional_median 86.464
+mixed 0.2 mean 86.174
+mixed 0.2 coordinate_median 85.935
+mixed 0.2 directional_median 86.345
+mixed 0.3 mean 85.872
+mixed 0.3 coordinate_median 85.865
+mixed 0.3 directional_median 86.304
+mixed 0.4 mean 85.327
+mixed 0.4 coordinate_median 85.599
+mixed 0.4 directional_median 85.963

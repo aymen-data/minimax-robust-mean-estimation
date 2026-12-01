@@ -1,0 +1,57 @@
+SIMULATION GAUSSIENNE SUR UNE BOULE
+
+Depuis ce répertoire, avec Python, NumPy, SciPy et Matplotlib installés,
+les commandes suivantes produisent toutes les tables et les deux figures.
+
+    python gaussian_benchmark.py --output . --repeats 200
+    python plot_gaussian.py --data-dir . --output .
+
+La graine par défaut est 241127. Les sorties statistiques de référence ont
+été obtenues avec Python 3.12.14, NumPy 2.3.5 et SciPy 1.18.1. Les temps
+varient selon le matériel, les versions, la charge et l'exécution de Jupyter.
+
+MODÈLE
+
+Paramètre en dimension cinq, de la forme (β,0), avec
+β = (0.8,-0.4,0.2,-0.1), de norme au plus R=3. On génère Y de loi
+normale de moyenne β et de covariance V diagonale en dimension quatre.
+On tire W centré réduit indépendamment et on observe X=(Y+Wh,W) avec
+h=(0.55,-0.30,0.20,0.10). La matrice de covariance ambiante est connue.
+La réduction par la précision restitue Y. Le script vérifie pour chaque
+spectre la matrice de réduction L=[I,-h] et l'identité LΣLᵀ=V.
+
+Chaque répétition simule 101 observations. Trois spectres de trace 8
+sont comparés, (2,2,2,2), (3,3,1,1) et (4,3,0.75,0.25). Les 200
+répétitions utilisent des bruits indépendants. Au sein d'une répétition,
+les mêmes normales centrées réduites servent aux trois spectres, aux deux
+attaques, aux trois budgets et aux quatre estimateurs.
+
+Pour k égal à 0, 20 ou 45, l'attaque choisit les k plus petites projections
+de V^{-1/2}(Y-β) dans la direction unitaire u. Elle modifie ces k lignes
+de X en préservant W pour que leurs coordonnées réduites deviennent toutes
+β+20 V^{1/2}u. Dans l'attaque axiale, u=(1,0,0,0). Dans l'attaque
+diagonale, u=(1,1,1,1)/2. Les deux étiquettes reproduisent la même
+configuration propre à k=0.
+
+La moyenne, la médiane coordonnée et la médiane géométrique (Weiszfeld
+modifié) travaillent dans les coordonnées réduites non blanchies.
+L'estimateur directionnel fractionne les tranches dyadiques de V en blocs
+de dimension 1 ou 2, blanchit chaque bloc et utilise soit la médiane
+scalaire, soit les médianes sur 16 directions du cercle et un programme
+linéaire de réconciliation au sens de la norme maximale. Les unités
+d'origine sont ensuite rétablies. Tout estimateur est projeté sur la boule
+euclidienne de rayon 3 et comparé à β par sa perte quadratique euclidienne.
+
+SORTIES
+
+gauss_losses.csv fournit les 14 400 pertes et les durées par ajustement.
+gauss_summary.csv donne les risques empiriques et erreurs-types.
+gauss_paired.csv donne les différences directionnelle moins comparateur
+sur les mêmes 200 réplications, ainsi que les intervalles de Monte-Carlo
+ponctuels à 95 % (moyenne ± quantile t à 199 degrés de liberté ×
+erreur-type). Un signe positif indique une erreur plus élevée pour
+l'estimateur directionnel. Les 18 configurations réutilisent en partie
+les mêmes données. Leur comparaison ne suppose pas leur indépendance.
+Les graphiques montrent les moyennes ± une erreur-type. Les pertes
+mesurées pour ces attaques et ce paramètre illustrent les estimateurs.
+Les constantes et le risque au pire cas du théorème relèvent de la preuve.

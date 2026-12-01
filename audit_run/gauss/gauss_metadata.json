@@ -1,0 +1,103 @@
+{
+  "seed": 241127,
+  "n": 101,
+  "repeats": 200,
+  "radius": 3.0,
+  "truth": [
+    0.8,
+    -0.4,
+    0.2,
+    -0.1
+  ],
+  "h": [
+    0.55,
+    -0.3,
+    0.2,
+    0.1
+  ],
+  "spectra": {
+    "flat": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "paired": [
+      3.0,
+      3.0,
+      1.0,
+      1.0
+    ],
+    "skewed": [
+      4.0,
+      3.0,
+      0.75,
+      0.25
+    ]
+  },
+  "directions": {
+    "axis": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "diagonal": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "budgets": [
+    0,
+    20,
+    45
+  ],
+  "q": 2,
+  "net_size_2d": 16,
+  "replacement_distance_whitened": 20,
+  "groups_zero_based": {
+    "flat": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "paired": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "skewed": [
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ]
+  },
+  "independent_samples": 200,
+  "row_count": 14400,
+  "ci": "Pointwise Student t Monte Carlo intervals for independent replications; same draws across methods, attacks, spectra and budgets. The two k=0 attack labels duplicate the clean observations.",
+  "timing": "Elapsed fitting and ball projection per method, including program solves; excludes shared sample generation and precision reduction. Timings vary by machine.",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.18.1",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "elapsed_seconds": 67.41185160000168
+}

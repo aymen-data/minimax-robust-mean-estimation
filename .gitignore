@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+Audit_Hammami_v2_4_reexecute.ipynb
+
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+/Hammami_Moyenne_Robuste_FR.pdf
+/Hammami_Robust_Mean_EN_v2_4.pdf

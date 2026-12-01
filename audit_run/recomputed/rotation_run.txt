@@ -1,0 +1,33 @@
+Completed paired draw 1/24
+Completed paired draw 2/24
+Completed paired draw 3/24
+Completed paired draw 4/24
+Completed paired draw 5/24
+Completed paired draw 6/24
+Completed paired draw 7/24
+Completed paired draw 8/24
+Completed paired draw 9/24
+Completed paired draw 10/24
+Completed paired draw 11/24
+Completed paired draw 12/24
+Completed paired draw 13/24
+Completed paired draw 14/24
+Completed paired draw 15/24
+Completed paired draw 16/24
+Completed paired draw 17/24
+Completed paired draw 18/24
+Completed paired draw 19/24
+Completed paired draw 20/24
+Completed paired draw 21/24
+Completed paired draw 22/24
+Completed paired draw 23/24
+Completed paired draw 24/24
+clean mean 86.644 86.644 0.0
+clean coordinate_median 86.032 86.7 0.668
+clean directional_median 86.311 86.477 0.167
+cyclic mean 65.695 65.695 0.0
+cyclic coordinate_median 78.81 80.764 1.955
+cyclic directional_median 80.004 80.173 0.169
+mixed mean 85.327 85.327 0.0
+mixed coordinate_median 85.385 85.875 0.489
+mixed directional_median 85.828 85.963 0.134

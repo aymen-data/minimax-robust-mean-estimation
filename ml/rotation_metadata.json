@@ -1,0 +1,33 @@
+{
+  "n_angles": 19,
+  "degrees": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90
+  ],
+  "directions": 16,
+  "attacked_draws": 24,
+  "n_test": 1797,
+  "per_class": 376,
+  "attacked_per_class": 150,
+  "seed": 20261127,
+  "clean_draws": 1,
+  "metric": "Euclidean in eight unstandardized training PCA scores",
+  "checks": "All zero-angle counts match supplied reference. Predictions at 0 and 90 agree for all methods; at 0 and 45 for directional medians."
+}

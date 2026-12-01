@@ -1,0 +1,29 @@
+{
+  "seed": 20261107,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.18.1",
+  "maximum_linear_reduction_identity_error": 3.408800541818999e-14,
+  "minimum_residual_covariance_eigenvalue": -2.704525938754434e-14,
+  "minimum_near_breakdown_coupling_probability": 0.8652075050892395,
+  "minimum_tested_quantile_ratio": 0.19064555929557264,
+  "scalar_replications": 30000,
+  "anisotropic_replications": 15000,
+  "note": "Numerical checks and illustrations, not proof or novelty certification."
+}
+
+Scalar table:
+{'N': 201, 'k': 0, 'epsilon': 0.0, 'psi': np.float64(0.004975124378109453), 'worst_median_risk': 0.0077583922994577505, 'mc_standard_error': 6.282803511970798e-05, 'risk_over_psi': np.float64(1.5594368521910078), 'replications': 30000}
+{'N': 201, 'k': 10, 'epsilon': 0.04975124378109453, 'psi': np.float64(0.007709729652219624), 'worst_median_risk': 0.04018821585612048, 'mc_standard_error': 0.00014301992865278893, 'risk_over_psi': np.float64(5.212662138490203), 'replications': 30000}
+{'N': 201, 'k': 20, 'epsilon': 0.09950248756218906, 'psi': np.float64(0.017072850108409324), 'worst_median_risk': 0.10403960308187891, 'mc_standard_error': 0.00023748097456676568, 'risk_over_psi': np.float64(6.093862619377982), 'replications': 30000}
+{'N': 201, 'k': 50, 'epsilon': 0.24875621890547264, 'psi': np.float64(0.1094393945210401), 'worst_median_risk': 0.5409495374224155, 'mc_standard_error': 0.0006238809830876192, 'risk_over_psi': np.float64(4.942914201872855), 'replications': 30000}
+{'N': 201, 'k': 80, 'epsilon': 0.39800995024875624, 'psi': np.float64(0.415219677351316), 'worst_median_risk': 1.8032747683066508, 'mc_standard_error': 0.0015235082220846276, 'risk_over_psi': np.float64(4.342941499809765), 'replications': 30000}
+{'N': 201, 'k': 95, 'epsilon': 0.472636815920398, 'psi': np.float64(0.8773872418560894), 'worst_median_risk': 4.103145674917874, 'mc_standard_error': 0.0036845479801449225, 'risk_over_psi': np.float64(4.676550420584848), 'replications': 30000}
+{'N': 201, 'k': 100, 'epsilon': 0.4975124378109453, 'psi': np.float64(1.5651604930717262), 'worst_median_risk': 8.96959599946896, 'mc_standard_error': 0.013560081654034474, 'risk_over_psi': np.float64(5.730783545312699), 'replications': 30000}
+
+Anisotropic table:
+{'lambda_value': 1, 'efficient_variance': 1.0, 'naive_variance': 1.0, 'efficient_risk': 0.10384016724426641, 'efficient_mc_se': 0.00033242147666816393, 'naive_risk': 0.10384016724426638, 'naive_mc_se': 0.0003324214766681639, 'theoretical_ratio': 1.0, 'observed_ratio': 0.9999999999999998, 'N': 201, 'k': 20, 'replications': 15000}
+{'lambda_value': 4, 'efficient_variance': 1.6, 'naive_variance': 2.5, 'efficient_risk': 0.16677353774530596, 'efficient_mc_se': 0.0005353495471740817, 'naive_risk': 0.2598079412501606, 'naive_mc_se': 0.0008389873126613414, 'theoretical_ratio': 1.5625, 'observed_ratio': 1.5578487136666452, 'N': 201, 'k': 20, 'replications': 15000}
+{'lambda_value': 25, 'efficient_variance': 1.9230769230769231, 'naive_variance': 13.0, 'efficient_risk': 0.20070440041364274, 'efficient_mc_se': 0.000642623485554903, 'naive_risk': 1.350067531088407, 'naive_mc_se': 0.004315771794148144, 'theoretical_ratio': 6.76, 'observed_ratio': 6.726646392933979, 'N': 201, 'k': 20, 'replications': 15000}
+{'lambda_value': 100, 'efficient_variance': 1.9801980198019802, 'naive_variance': 50.5, 'efficient_risk': 0.20614342999774715, 'efficient_mc_se': 0.0006615288512951038, 'naive_risk': 5.234426170702336, 'naive_mc_se': 0.016693973109529428, 'theoretical_ratio': 25.5025, 'observed_ratio': 25.392156183486133, 'N': 201, 'k': 20, 'replications': 15000}
+{'lambda_value': 1000, 'efficient_variance': 1.998001998001998, 'naive_variance': 500.5, 'efficient_risk': 0.20812045760645043, 'efficient_mc_se': 0.000668438342757559, 'naive_risk': 51.89562146317088, 'naive_mc_se': 0.16551057429552718, 'theoretical_ratio': 250.50025, 'observed_ratio': 249.3537735790681, 'N': 201, 'k': 20, 'replications': 15000}

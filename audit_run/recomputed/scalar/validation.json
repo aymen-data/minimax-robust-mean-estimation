@@ -1,0 +1,13 @@
+{
+  "seed": 20261107,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.18.1",
+  "maximum_linear_reduction_identity_error": 3.408800541818999e-14,
+  "minimum_residual_covariance_eigenvalue": -2.704525938754434e-14,
+  "minimum_near_breakdown_coupling_probability": 0.8652075050892395,
+  "minimum_tested_quantile_ratio": 0.19064555929557264,
+  "scalar_replications": 30000,
+  "anisotropic_replications": 15000,
+  "note": "Numerical checks and illustrations, not proof or novelty certification."
+}

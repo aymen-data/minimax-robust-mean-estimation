@@ -1,0 +1,10 @@
+{
+  "dimensions": 8,
+  "geometry": "Euclidean distances in all eight unstandardized PCA scores",
+  "solver": "modified Weiszfeld, mean initialization, relative step tolerance 1e-11",
+  "maximum_iterations_observed": 39,
+  "clean_unique_draws": 1,
+  "contaminated_draws": 24,
+  "seed": 20261127,
+  "interval": "Two-sided, unadjusted Student 95% intervals for Monte Carlo means of accuracy or paired differences across corruption draws, conditional on the fixed training and test images. No interval for the intact control."
+}

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: Please cite this software when using the accompanying code or numerical results.
+type: software
+title: Reproduction code for Minimax Robust Mean Estimation under Anisotropic Gaussian
+  Noise and Star-Shaped Constraints
+authors:
+- family-names: Hammami
+  given-names: Aymen
+version: '2.4'
+abstract: Numerical experiments and reproducibility materials accompanying the manuscript
+  on minimax robust mean estimation under anisotropic Gaussian noise. Manuscript under
+  moderation at HAL at the time of preparation; no journal acceptance claimed.

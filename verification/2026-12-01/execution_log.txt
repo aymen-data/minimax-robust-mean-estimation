@@ -1,0 +1,3 @@
+Full reference notebook executed successfully.
+13 code cells executed; 3 figures integrated.
+Exit status: 0
