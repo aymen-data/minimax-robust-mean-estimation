@@ -11,3 +11,19 @@ abstract: Numerical experiments and reproducibility materials accompanying the p
   on minimax robust mean estimation under anisotropic Gaussian noise
   (arXiv:2612.01712 [math.ST], HAL hal-05886156); no journal acceptance claimed.
 repository-code: https://github.com/aymen-data/minimax-robust-mean-estimation
+preferred-citation:
+  type: article
+  authors:
+  - family-names: Hammami
+    given-names: Aymen
+  title: Minimax Robust Mean Estimation under Anisotropic Gaussian Noise and
+    Star-Shaped Constraints
+  year: 2026
+  url: https://arxiv.org/abs/2612.01712
+  identifiers:
+  - type: other
+    value: arXiv:2612.01712
+    description: arXiv identifier
+  - type: other
+    value: hal-05886156
+    description: HAL record

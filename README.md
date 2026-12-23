@@ -1,12 +1,37 @@
 # Minimax robust mean estimation under anisotropic Gaussian noise
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.01712-b31b1b.svg)](https://arxiv.org/abs/2612.01712)
+[![Python 3.13](https://img.shields.io/badge/Python-3.13-3776ab.svg)](requirements.txt)
+[![Data guide](https://img.shields.io/badge/docs-data_guide-2ea44f.svg)](docs/DATA.md)
+
 **Numerical experiments and reproducibility materials — v2.4**
 
 Aymen Hammami · SAMM (UR 4543), Université Paris 1 Panthéon-Sorbonne.
 
+[Preprint](https://arxiv.org/abs/2612.01712) ·
+[Data guide](docs/DATA.md) ·
+[Notebook](Audit_Hammami_v2_4.ipynb) ·
+[Reproducibility](#reproducibility-verification) ·
+[Citation](#citation)
+
 This repository accompanies the preprint *Minimax Robust Mean Estimation under Anisotropic Gaussian Noise and Star-Shaped Constraints: Sharp rates on Euclidean balls and known subspaces*. It studies mean estimation for a Gaussian distribution with known anisotropic covariance, a radius constraint in a known affine subspace, and a fixed budget of arbitrarily replaced observations. The numerical experiments examine selected robust estimators, including coordinate, directional and geometric medians.
 
 The preprint is available as [arXiv:2612.01712 [math.ST]](https://arxiv.org/abs/2612.01712) (submitted on 1 December 2026), with HAL record `hal-05886156`. No journal acceptance is claimed. The manuscript source and editorial correspondence are not distributed in this code-only edition.
+
+## What is in this repository?
+
+- **Simulation code** for Gaussian, handwritten-digits, scalar, margin and
+  rotation experiments;
+- **reference result tables** with run-level losses and accuracies, summaries,
+  paired contrasts, metadata and random seeds;
+- **an executed notebook** and bilingual figures;
+- **archived audit and verification outputs** showing how the reference
+  tables were checked;
+- **one bundled third-party dataset**, the UCI handwritten-digits archive.
+
+The manuscript source is not included. For the provenance, schemas, row
+counts, licences and regeneration commands for every data family, see the
+**[data guide](docs/DATA.md)**.
 
 ## Results at a glance
 
@@ -71,6 +96,7 @@ python ml/rotation_digits.py --model-dir ml --archive ml/optdigits.zip --referen
 | `figures/`, `plot_en/` | Original bilingual figures and plotting scripts |
 | `audit_run/` | Original archived run and comparison reports |
 | `verification/2026-12-01/` | Separate evidence from the successful full rerun and the code-only final-cell checks |
+| `docs/DATA.md` | Data provenance, schemas, row counts, licences and regeneration guide |
 | `CITATION.cff`, `DATA_LICENSE.md` | Software citation and third-party dataset attribution |
 
 ## Reproducibility verification
@@ -79,8 +105,48 @@ On 1 December 2026, the full original notebook completed all 13 code cells and p
 
 The present notebook preserves the outputs of the first eleven code cells from that successful run. Its last two cells were adapted to make the source comparison optional and executed separately against the real rerun results; an end-to-end rerun of the adapted notebook is not claimed. See [verification details](verification/2026-12-01/README.md).
 
-## Data and citation
+## Data
 
-The original Optical Recognition of Handwritten Digits data are from E. Alpaydin and C. Kaynak (1998), UCI Machine Learning Repository, [DOI: 10.24432/C50P49](https://doi.org/10.24432/C50P49), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [DATA_LICENSE.md](DATA_LICENSE.md). Cite the software using [CITATION.cff](CITATION.cff).
+Start with the **[data guide](docs/DATA.md)**. It documents:
 
-No open-source license for the original research code has been assigned by the author. The dataset license is separate; public visibility alone does not grant an open-source license for the code.
+- the synthetic Gaussian protocol and its 14,400 run-level losses;
+- the UCI handwritten-digits archive, official split, PCA representation and
+  corruption scenarios;
+- every principal CSV table, its row count and important columns;
+- the difference between reference results, `audit_run/` outputs and the
+  separate `verification/2026-12-01/` rerun;
+- seeds, integrity information, licences and regeneration commands.
+
+The original Optical Recognition of Handwritten Digits data are from
+E. Alpaydin and C. Kaynak (1998), UCI Machine Learning Repository,
+[DOI: 10.24432/C50P49](https://doi.org/10.24432/C50P49), under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See
+[DATA_LICENSE.md](DATA_LICENSE.md) for the full attribution.
+
+## Citation
+
+Please cite the preprint when using the theory or numerical results:
+
+```bibtex
+@misc{hammami2026minimax,
+  author       = {Hammami, Aymen},
+  title        = {Minimax Robust Mean Estimation under Anisotropic Gaussian
+                  Noise and Star-Shaped Constraints},
+  year         = {2026},
+  eprint       = {2612.01712},
+  archivePrefix = {arXiv},
+  primaryClass = {math.ST},
+  url          = {https://arxiv.org/abs/2612.01712}
+}
+```
+
+GitHub can also generate a software citation from
+[CITATION.cff](CITATION.cff).
+
+## Licence and reuse
+
+No open-source licence for the original research code has been assigned by
+the author. The UCI dataset licence is separate; public visibility alone
+does not grant an open-source licence for the code. No separate licence is
+stated here for the generated result tables and figures, so please contact
+the author before reusing them beyond ordinary citation and inspection.
