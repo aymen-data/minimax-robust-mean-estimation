@@ -4,9 +4,9 @@
 
 Aymen Hammami · SAMM (UR 4543), Université Paris 1 Panthéon-Sorbonne.
 
-This repository candidate accompanies the manuscript *Minimax Robust Mean Estimation under Anisotropic Gaussian Noise and Star-Shaped Constraints: Sharp rates on Euclidean balls and known subspaces*. It studies mean estimation for a Gaussian distribution with known anisotropic covariance, a radius constraint in a known affine subspace, and a fixed budget of arbitrarily replaced observations. The numerical experiments examine selected robust estimators, including coordinate, directional and geometric medians.
+This repository accompanies the preprint *Minimax Robust Mean Estimation under Anisotropic Gaussian Noise and Star-Shaped Constraints: Sharp rates on Euclidean balls and known subspaces*. It studies mean estimation for a Gaussian distribution with known anisotropic covariance, a radius constraint in a known affine subspace, and a fixed budget of arbitrarily replaced observations. The numerical experiments examine selected robust estimators, including coordinate, directional and geometric medians.
 
-The manuscript was deposited on HAL (record `hal-05886156`, version 1) and is still in moderation according to the last observed status. No public access, arXiv identifier or journal acceptance is asserted. The full manuscript and editorial correspondence are not distributed in this code-only edition.
+The preprint is available as [arXiv:2612.01712 [math.ST]](https://arxiv.org/abs/2612.01712) (submitted on 1 December 2026), with HAL record `hal-05886156`. No journal acceptance is claimed. The manuscript source and editorial correspondence are not distributed in this code-only edition.
 
 ## Results at a glance
 
@@ -83,4 +83,4 @@ The present notebook preserves the outputs of the first eleven code cells from t
 
 The original Optical Recognition of Handwritten Digits data are from E. Alpaydin and C. Kaynak (1998), UCI Machine Learning Repository, [DOI: 10.24432/C50P49](https://doi.org/10.24432/C50P49), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [DATA_LICENSE.md](DATA_LICENSE.md). Cite the software using [CITATION.cff](CITATION.cff).
 
-No open-source license for the original research code has been assigned by the author in the supplied materials. The dataset license is separate; public visibility alone would not grant an open-source license. This release candidate should remain private until the author confirms rights and the applicable editorial conditions.
+No open-source license for the original research code has been assigned by the author. The dataset license is separate; public visibility alone does not grant an open-source license for the code.

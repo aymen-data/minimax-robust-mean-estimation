@@ -7,6 +7,7 @@ authors:
 - family-names: Hammami
   given-names: Aymen
 version: '2.4'
-abstract: Numerical experiments and reproducibility materials accompanying the manuscript
-  on minimax robust mean estimation under anisotropic Gaussian noise. Manuscript under
-  moderation at HAL at the time of preparation; no journal acceptance claimed.
+abstract: Numerical experiments and reproducibility materials accompanying the preprint
+  on minimax robust mean estimation under anisotropic Gaussian noise
+  (arXiv:2612.01712 [math.ST], HAL hal-05886156); no journal acceptance claimed.
+repository-code: https://github.com/aymen-data/minimax-robust-mean-estimation
